@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Szymon's Awesome Keyboard</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+    <h1 class="ascii-art1">    ___       ___       ___       ___       ___       ___            ___            ___       ___       ___       ___       ___       ___   
+   /\  \     /\  \     /\__\     /\__\     /\  \     /\__\          /\  \          /\  \     /\__\     /\  \     /\  \     /\  \     /\__\  
+  /::\  \   _\:\  \   |::L__L   /::L_L_   /::\  \   /:| _|_        /::\  \        /::\  \   /:| _|_   /::\  \   /::\  \   /::\  \   /:/ _/_ 
+ /\:\:\__\ /::::\__\  |:::\__\ /:/L:\__\ /:/\:\__\ /::|/\__\      /:/\:\__\      /\:\:\__\ /::|/\__\ /:/\:\__\ /::\:\__\ /:/\:\__\ /::-"\__\
+ \:\:\/__/ \::;;/__/  /:;;/__/ \/_/:/  / \:\/:/  / \/|::/  /      \:\:\/__/      \:\:\/__/ \/|::/  / \:\/:/  / \:\:\/  / \:\ \/__/ \;:;-",-"
+  \::/  /   \:\__\    \/__/      /:/  /   \::/  /    |:/  /        \::/  /        \::/  /    |:/  /   \::/  /   \:\/  /   \:\__\    |:|  |  
+   \/__/     \/__/               \/__/     \/__/     \/__/          \/__/          \/__/     \/__/     \/__/     \/__/     \/__/     \|__|  </h1>
+
+
+
+    <div class="Main">
+        <h1>Szymon's Awesome Keyboard</h1>
+        <p>
+            <label for="freq-mode-switch">Background Second Voice:</label>
+            <input type="checkbox" id="freq-mode-switch" />
+        </p>
+        <p>
+            <label for="mySelect">Choose a wave shape:</label>
+
+            <select id="mySelect">
+            <option value="sine">Sine</option>
+            <option value="square">Square</option>
+            <option value="sawtooth">Sawtooth</option>
+            <option value="triangle">Triangle</option>
+            </select>
+        </p>
+        <p>
+            Short average
+            <meter id="avg-level" min="0" max="1" value="0"></meter>
+            <span id="avg-level-text">0.00</span> Amplitude
+        </p>
+        <p>
+            Instantaneous
+            <meter id="inst-level" min="0" max="1" value="0"></meter>
+            <span id="inst-level-text">0.00</span> Amplitude
+        </p>
+
+        <!-- Oscilloscope: shows current waveform from the analyser -->
+        <canvas id="oscilloscope" width="300" height="140" style="display:block; margin:12px auto; background:#111; border:1px solid #333;"></canvas>
+
+        <img id="dancing-gif" alt="Dancing Bailar" style="width: 200px; height: 200px; display: none; margin: 0 auto;">
+
+        
+    </div>
+
+
+    <h1 class="ascii-art2">    ___       ___       ___       ___       ___       ___            ___            ___       ___       ___       ___       ___       ___   
+   /\__\     /\  \     /\  \     /\  \     /\__\     /\  \          /\  \          /\__\     /\  \     /\__\     /\__\     /\  \     /\  \  
+  /:/ _/_   /::\  \   /::\  \   /::\  \   /:| _|_   /::\  \        /::\  \        /:| _|_   /::\  \   /::L_L_   |::L__L   _\:\  \   /::\  \ 
+ /::-"\__\ /:/\:\__\ /::\:\__\ /:/\:\__\ /::|/\__\ /\:\:\__\      /:/\:\__\      /::|/\__\ /:/\:\__\ /:/L:\__\  |:::\__\ /::::\__\ /\:\:\__\
+ \;:;-",-" \:\ \/__/ \:\:\/  / \:\/:/  / \/|::/  / \:\:\/__/      \:\:\/__/      \/|::/  / \:\/:/  / \/_/:/  /  /:;;/__/ \::;;/__/ \:\:\/__/
+  |:|  |    \:\__\    \:\/  /   \::/  /    |:/  /   \::/  /        \::/  /         |:/  /   \::/  /    /:/  /   \/__/     \:\__\    \::/  / 
+   \|__|     \/__/     \/__/     \/__/     \/__/     \/__/          \/__/          \/__/     \/__/     \/__/               \/__/     \/__/  </h1>
+
+</body>
+<script src="script2.js"></script>
+
+</html>
